@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-types
+dist-demo
+out
+
+# OS
+.DS_Store
+
+# Logs
+*.log*
+
+# Env
+.env
